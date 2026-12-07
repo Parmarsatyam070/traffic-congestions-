@@ -1,0 +1,83 @@
+{
+  "best_model": "XGBoost Regressor",
+  "models": [
+    {
+      "Model": "XGBoost Regressor",
+      "MAE": 232.4185028076172,
+      "MSE": 146529.765625,
+      "RMSE": 382.79206578114963,
+      "R2": 0.9622458219528198
+    },
+    {
+      "Model": "Random Forest Regressor",
+      "MAE": 243.8293750570741,
+      "MSE": 171851.18879736026,
+      "RMSE": 414.5493804088486,
+      "R2": 0.9557216213826467
+    },
+    {
+      "Model": "Decision Tree Regressor",
+      "MAE": 260.53072381395566,
+      "MSE": 194412.66878578268,
+      "RMSE": 440.922520161743,
+      "R2": 0.9499085353045913
+    },
+    {
+      "Model": "Manual Linear Regression",
+      "MAE": 643.4483703330077,
+      "MSE": 763535.9062054325,
+      "RMSE": 873.80541667206,
+      "R2": 0.803270886983661
+    }
+  ],
+  "train_rows": 32460,
+  "test_rows": 8115,
+  "train_date_range": [
+    "2012-10-02 09:00:00",
+    "2017-10-26 17:00:00"
+  ],
+  "test_date_range": [
+    "2017-10-26 18:00:00",
+    "2018-09-30 23:00:00"
+  ],
+  "feature_columns": [
+    "temp_c",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "is_rush_hour",
+    "is_holiday",
+    "hour_sin",
+    "hour_cos",
+    "weather_main"
+  ],
+  "numerical_features": [
+    "temp_c",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "is_rush_hour",
+    "is_holiday",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "categorical_features": [
+    "weather_main"
+  ],
+  "saved_model_paths": {
+    "Manual Linear Regression": "C:\\Users\\singh\\python library\\applied project\\Traffic-Congestion-Prediction\\models\\manual_linear_regression.joblib",
+    "Decision Tree Regressor": "C:\\Users\\singh\\python library\\applied project\\Traffic-Congestion-Prediction\\models\\decision_tree_regressor.joblib",
+    "Random Forest Regressor": "C:\\Users\\singh\\python library\\applied project\\Traffic-Congestion-Prediction\\models\\random_forest_regressor.joblib",
+    "XGBoost Regressor": "C:\\Users\\singh\\python library\\applied project\\Traffic-Congestion-Prediction\\models\\xgboost_regressor.joblib"
+  },
+  "best_model_path": "C:\\Users\\singh\\python library\\applied project\\Traffic-Congestion-Prediction\\models\\best_traffic_model.joblib",
+  "skipped_models": []
+}

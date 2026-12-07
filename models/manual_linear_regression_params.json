@@ -1,0 +1,46 @@
+{
+  "model": "Manual Linear Regression (NumPy Batch Gradient Descent)",
+  "learning_rate": 0.1,
+  "n_iterations": 2000,
+  "train_rows": 32460,
+  "test_rows": 8115,
+  "initial_mse_loss": 14750919.452064078,
+  "final_mse_loss": 785473.1739365744,
+  "bias": 2944.3912280999252,
+  "weights": {
+    "num__temp_c": 83.20704370578936,
+    "num__rain_1h": -24.011301477044046,
+    "num__snow_1h": -10.134184521061018,
+    "num__clouds_all": -25.088792863334838,
+    "num__hour": 389.32058291045195,
+    "num__day_of_week": 76.67445099005884,
+    "num__month": -31.645388719091503,
+    "num__is_weekend": -332.7615745154635,
+    "num__is_rush_hour": 594.4958277717668,
+    "num__is_holiday": -163.81091404886277,
+    "num__hour_sin": -166.8551763147347,
+    "num__hour_cos": -1334.1323039134859,
+    "cat__weather_main_Clear": 333.9097047550296,
+    "cat__weather_main_Clouds": 358.09942306283915,
+    "cat__weather_main_Drizzle": 378.4497625750239,
+    "cat__weather_main_Fog": 400.40356636442533,
+    "cat__weather_main_Haze": 243.66015904902343,
+    "cat__weather_main_Mist": 307.8222361877561,
+    "cat__weather_main_Rain": 342.9970726009386,
+    "cat__weather_main_Snow": 316.042678000961,
+    "cat__weather_main_Squall": 4.933652806151155,
+    "cat__weather_main_Thunderstorm": 258.07297269776967
+  },
+  "train_metrics": {
+    "MAE": 649.1277135583304,
+    "MSE": 783694.0913196801,
+    "RMSE": 885.2649836741991,
+    "R2": 0.8017787382734722
+  },
+  "test_metrics": {
+    "MAE": 643.4483703330077,
+    "MSE": 763535.9062054325,
+    "RMSE": 873.80541667206,
+    "R2": 0.803270886983661
+  }
+}

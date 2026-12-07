@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Raw and processed datasets (keep directory structure, ignore data files)
+data/raw/*.csv
+data/raw/*.csv.gz
+data/processed/*.csv
+data/processed/*.parquet
+
+# Saved trained models & artifacts
+models/*.joblib
+models/*.pkl
+models/*.model
+
+# Generated figures & reports (optional to track; uncomment to ignore)
+# reports/figures/*.png
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
